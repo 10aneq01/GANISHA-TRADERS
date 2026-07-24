@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Ganisha Traders, Karaikal</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="container" id="topbar-content"></div></div>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="/index.html" class="brand">
+      <div class="brand-mark">GT</div>
+      <div class="brand-text">
+        <div class="name">Ganisha Traders</div>
+        <div class="sub">KARAIKAL BAZAAR · EST. BUILDING MATERIALS</div>
+      </div>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/products.html">Products</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="/cart.html" class="cart-pill">Order <span class="count" data-cart-count>0</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb">HOME / CONTACT</div>
+    <h1>Get In Touch</h1>
+    <p class="lead-text">Call, WhatsApp, or send an enquiry below — we usually reply within the day.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Reach us directly</p>
+      <ul class="info-list" id="contact-info"></ul>
+      <div class="map-frame" id="map-frame"></div>
+    </div>
+
+    <div class="form-card">
+      <h3>Send an Enquiry</h3>
+      <form id="contact-form">
+        <div class="field">
+          <label for="name">Name *</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="phone">Phone *</label>
+            <input type="tel" id="phone" required pattern="[0-9+ ]{8,15}">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email">
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Message *</label>
+          <textarea id="message" rows="4" required placeholder="Tell us what you're looking for…"></textarea>
+        </div>
+        <button type="submit" class="btn brick full">Send Message</button>
+        <div class="form-msg" id="contact-msg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container" id="footer-content"></div>
+</footer>
+<a class="whatsapp-fab" id="whatsapp-fab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
+<script src="/js/main.js"></script>
+<script src="/js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us — Ganisha Traders, Karaikal</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="container" id="topbar-content"></div></div>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="/index.html" class="brand">
+      <div class="brand-mark">GT</div>
+      <div class="brand-text">
+        <div class="name">Ganisha Traders</div>
+        <div class="sub">KARAIKAL BAZAAR · EST. BUILDING MATERIALS</div>
+      </div>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/products.html">Products</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="/cart.html" class="cart-pill">Order <span class="count" data-cart-count>0</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb">HOME / ABOUT</div>
+    <h1>About Ganisha Traders</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container split-2">
+    <div>
+      <p class="eyebrow">Our story</p>
+      <h2>A trusted materials dealer in Karaikal Bazaar</h2>
+      <p class="text-muted">Ganisha Traders is a Karaikal Bazaar dealer for AAC Blocks, Weber tile adhesives, elevation tiles, UPVC windows, jaali bricks and natural stones. Rated 4.9 out of 5 across 65 customer ratings, the shop is known for honest advice and reliable stock for both home-builders and contractors.</p>
+      <p class="text-muted">Whether you're building a home from the ground up or renovating a single room, the team helps you choose the right material for the job — not just the most expensive one.</p>
+      <div class="mt-lg">
+        <a href="/products.html" class="btn brick">Explore Our Products</a>
+      </div>
+    </div>
+    <div class="hero-image tilt-left">
+      <img src="/images/store-shelf.jpeg" alt="Inside Ganisha Traders showroom shelves">
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container split-2">
+    <div>
+      <p class="eyebrow">Shop timings</p>
+      <h2>Open all 7 days</h2>
+      <table class="timing-table" id="timing-table"></table>
+    </div>
+    <div>
+      <p class="eyebrow">Find us</p>
+      <h2>Bharathiyar Road</h2>
+      <ul class="info-list" id="about-address"></ul>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container" id="footer-content"></div>
+</footer>
+<a class="whatsapp-fab" id="whatsapp-fab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
+<script src="/js/main.js"></script>
+<script>
+document.addEventListener("config-ready", (e) => {
+  const cfg = e.detail;
+  document.getElementById("timing-table").innerHTML = cfg.timings.map(t => `
+    <tr><td>${t.day}</td><td>${t.hours}</td></tr>
+  `).join("");
+  document.getElementById("about-address").innerHTML = `
+    <li><span class="label">Address</span><span>${cfg.address.line1}, ${cfg.address.line2}, ${cfg.address.line3}</span></li>
+    <li><span class="label">Phone</span><span>${cfg.phones.join(" · ")}</span></li>
+    <li><span class="label">Email</span><span>${cfg.email}</span></li>
+    <li><span class="label">Instagram</span><span><a href="${cfg.instagram}" target="_blank" rel="noopener">@ganisha_traders_gt</a></span></li>
+  `;
+});
+</script>
+</body>
+</html>
